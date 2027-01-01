@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026 → 2027 4K Magic VFX Reel &amp; Shayari Hub ✨🌌</title>
+<meta name="description" content="बिना किसी ऐप के अपनी 1 फ़ोटो, शायरी और MP3 या वीडियो के ऑडियो से 4K जादुई 3D VFX रील (Time-Vortex, Spark Portal, Butterflies) फ्री में बनाएँ और MP4 डाउनलोड करें।">
+<meta name="theme-color" content="#070510">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 → 2027 4K Magic VFX Reel &amp; Shayari Hub ✨🌌">
+<meta property="og:description" content="सिर्फ़ 1 फ़ोटो, मनपसंद शायरी और गाने से कैमरे से असंभव 3D सिनेमा VFX 4K MP4 रील फ्री में बनाएँ — बिना ऐप, बिना वॉटरमार्क!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600;700&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "क्या 2026 से 2027 जादुई 4K रील बनाना पूरी तरह फ्री है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "जी हाँ, यह 100% फ्री वेब टूल है। इसमें कोई लॉगिन, ऐप डाउनलोड या वॉटरमार्क नहीं है। आप सीधे ब्राउज़र में 720p, 1080p FHD, 2K और 4K MP4 वीडियो बना सकते हैं।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या मेरी फ़ोटो और गाना किसी सर्वर पर अपलोड होता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं, यह टूल 100% Client-Side तकनीक पर चलता है। आपकी फ़ोटो, शायरी और ऑडियो केवल आपके फ़ोन या कंप्यूटर में प्रोसेस होते हैं।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या किसी वीडियो से अपने-आप ऑडियो निकालकर रील बना सकते हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "जी हाँ, आप MP3 गाने के अलावा अपनी गैलरी का कोई भी MP4 या शॉर्ट वीडियो चुन सकते हैं—टूल अपने-आप उसका ऑडियो निकालकर रील में जोड़ देता है।"
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+html,body{
+  margin:0;padding:0;min-height:100dvh;width:100%;
+  background:radial-gradient(circle at top center,#1a0b34 0%,#090614 48%,#040309 100%);
+  color:#f8f6ff;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  scroll-behavior:smooth;
+}
+.vsp2-page-shell{
+  width:100%;max-width:1020px;margin:0 auto;
+  padding:max(14px,env(safe-area-inset-top)) 12px max(34px,env(safe-area-inset-bottom));
+  box-sizing:border-box;
+}
+@media(min-width:760px){
+  .vsp2-page-shell{padding:24px 20px 48px;}
+}
+
+.vsp2-root{
+  --bg0:#070510;--bg1:#120d24;--bg2:#1b1334;--gold:#ffd700;--amber:#ff9f1c;
+  --pink:#ff2e88;--cyan:#00e5ff;--mint:#22c55e;--txt:#f8f6ff;--muted:#c8bedc;
+  width:100%;max-width:100%;margin:0;padding:0;box-sizing:border-box;
+  font-family:'Hind','Poppins',system-ui,-apple-system,sans-serif;
+  color:var(--txt);background:transparent;line-height:1.7;font-size:16.5px;
+}
+.vsp2-root *,.vsp2-root *::before,.vsp2-root *::after{box-sizing:border-box;}
+
+/* 1. CINEMA HERO WITH LIVE ANIMATED SPARK CANVAS */
+.vsp2-hero{
+  position:relative;overflow:hidden;border-radius:20px;padding:34px 18px 28px;
+  background:radial-gradient(circle at 20% 15%,rgba(255,46,136,0.28),transparent 48%),
+             radial-gradient(circle at 82% 22%,rgba(0,229,255,0.22),transparent 46%),
+             linear-gradient(155deg,#190c33 0%,#0b0718 55%,#05030b 100%);
+  border:1.5px solid rgba(255,215,0,0.42);
+  box-shadow:0 16px 42px rgba(7,5,16,0.55);
+  text-align:center;margin-bottom:18px;
+}
+#vsp2HeroCanvas{
+  position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;
+}
+.vsp2-hero-in{position:relative;z-index:2;max-width:780px;margin:0 auto;}
+.vsp2-live-pill{
+  display:inline-flex;align-items:center;gap:7px;padding:5px 14px;border-radius:999px;
+  background:rgba(255,215,0,0.13);border:1px solid rgba(255,215,0,0.52);
+  color:#ffe87c;font-size:12.5px;font-weight:800;letter-spacing:.3px;margin-bottom:12px;
+}
+.vsp2-pulse{
+  width:8px;height:8px;border-radius:50%;background:var(--mint);
+  box-shadow:0 0 0 0 rgba(34,197,94,0.8);animation:vsp2Pulse 1.8s infinite;
+}
+@keyframes vsp2Pulse{
+  0%{box-shadow:0 0 0 0 rgba(34,197,94,0.75);}
+  70%{box-shadow:0 0 0 9px rgba(34,197,94,0);}
+  100%{box-shadow:0 0 0 0 rgba(34,197,94,0);}
+}
+.vsp2-year-stage{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:6px 18px;border-radius:14px;margin-bottom:10px;
+  background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.16);
+  backdrop-filter:blur(6px);
+}
+.vsp2-y-old{font-size:20px;font-weight:900;color:#b8accf;text-decoration:line-through;opacity:.75;}
+.vsp2-y-arr{font-size:18px;color:var(--cyan);font-weight:900;}
+.vsp2-y-new{
+  font-size:26px;font-weight:900;letter-spacing:1px;
+  background:linear-gradient(90deg,#fff6c2,#ffd700,#ff9f1c,#ffd700);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.vsp2-hero h1{
+  margin:4px 0 10px;font-family:'Poppins','Hind',sans-serif;
+  font-size:clamp(22px,5.5vw,34px);font-weight:900;line-height:1.25;color:#ffffff;
+  text-shadow:0 4px 18px rgba(0,0,0,0.65);
+}
+.vsp2-hero h1 span{color:var(--gold);}
+.vsp2-hero p{
+  margin:0 auto 18px;font-size:15.8px;color:#e7dff5;max-width:660px;
+}
+.vsp2-cta-row{
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;
+}
+.vsp2-btn-gold{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;text-decoration:none !important;
+  background:linear-gradient(135deg,#ff2e88 0%,#ff9f1c 50%,#ffd700 100%);
+  color:#1a040e !important;font-weight:900;font-size:16.5px;border:1.5px solid #fff;
+  box-shadow:0 8px 26px rgba(255,159,28,0.45);transition:transform .2s,box-shadow .2s;
+}
+.vsp2-btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,46,136,0.52);}
+.vsp2-btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:12px 20px;border-radius:999px;text-decoration:none !important;
+  background:rgba(0,229,255,0.12);border:1.5px solid rgba(0,229,255,0.55);
+  color:#d9fbff !important;font-weight:800;font-size:15px;
+}
+.vsp2-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px;
+  padding-top:16px;border-top:1px solid rgba(255,255,255,0.12);
+}
+@media(max-width:560px){.vsp2-stats{grid-template-columns:repeat(2,1fr);}}
+.vsp2-stat{
+  background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);
+  border-radius:12px;padding:9px 6px;
+}
+.vsp2-stat b{display:block;font-size:17px;color:var(--gold);line-height:1.2;}
+.vsp2-stat span{font-size:12px;color:var(--muted);}
+
+/* 2. SECTION SHELLS */
+.vsp2-sec{
+  background:linear-gradient(180deg,#140e27 0%,#0c081a 100%);
+  border:1px solid rgba(255,215,0,0.24);border-radius:18px;
+  padding:20px 16px;margin-bottom:18px;
+  box-shadow:0 10px 28px rgba(0,0,0,0.32);
+}
+.vsp2-sec-hd{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  margin-bottom:14px;padding-bottom:9px;border-bottom:1px solid rgba(255,215,0,0.2);
+}
+.vsp2-sec-hd h2{
+  margin:0;font-size:20px;font-weight:900;color:var(--gold);line-height:1.3;
+}
+.vsp2-sec-hd small{
+  font-size:12px;font-weight:700;color:var(--cyan);
+  background:rgba(0,229,255,0.1);padding:3px 10px;border-radius:999px;
+  border:1px solid rgba(0,229,255,0.3);
+}
+
+/* 3. INTERACTIVE VFX PREVIEW SHOWCASE TABS */
+.vsp2-vfx-tabs{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:14px;
+}
+@media(max-width:600px){.vsp2-vfx-tabs{grid-template-columns:repeat(2,1fr);}}
+.vsp2-vtab{
+  cursor:pointer;padding:10px 8px;border-radius:12px;
+  border:1.5px solid rgba(255,255,255,0.14);background:rgba(255,255,255,0.04);
+  color:#d9d0ea;font-family:inherit;font-size:13.5px;font-weight:800;
+  text-align:center;transition:all .2s;
+}
+.vsp2-vtab.active{
+  border-color:var(--pink);color:#ffffff;
+  background:linear-gradient(135deg,rgba(255,46,136,0.26),rgba(255,215,0,0.14));
+  box-shadow:0 0 16px rgba(255,46,136,0.28);
+}
+.vsp2-vfx-stage{
+  display:grid;grid-template-columns:160px 1fr;gap:16px;align-items:center;
+  background:rgba(5,3,12,0.72);border:1px solid rgba(0,229,255,0.28);
+  border-radius:15px;padding:15px;
+}
+@media(max-width:560px){.vsp2-vfx-stage{grid-template-columns:1fr;text-align:center;}}
+.vsp2-vfx-orb{
+  width:140px;height:140px;margin:0 auto;border-radius:50%;position:relative;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(circle,rgba(255,215,0,0.28),rgba(255,46,136,0.14) 55%,rgba(0,0,0,0.4) 100%);
+  border:2px solid var(--gold);box-shadow:0 0 28px rgba(255,215,0,0.28);
+  animation:vsp2Float 3s ease-in-out infinite;
+}
+@keyframes vsp2Float{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.vsp2-vfx-orb span.ico{font-size:44px;line-height:1;}
+.vsp2-vfx-orb span.tag{
+  margin-top:6px;font-size:11px;font-weight:800;color:#fff;
+  background:rgba(0,0,0,0.55);padding:2px 9px;border-radius:999px;
+}
+.vsp2-vfx-info h3{margin:0 0 6px;font-size:19px;color:#ffffff;font-weight:900;}
+.vsp2-vfx-info p{margin:0 0 11px;font-size:15px;color:#e4dcf2;}
+.vsp2-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;}
+@media(max-width:560px){.vsp2-chips{justify-content:center;}}
+.vsp2-chip{
+  font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:rgba(0,229,255,0.12);border:1px solid rgba(0,229,255,0.35);color:#aef5ff;
+}
+
+/* 4. GLOWING STEP TIMELINE */
+.vsp2-steps{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:11px;
+}
+.vsp2-step{
+  position:relative;padding:15px 14px;border-radius:14px;
+  background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.11);
+}
+.vsp2-step-n{
+  display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:900;
+  background:linear-gradient(90deg,var(--pink),var(--amber));color:#1a040e;margin-bottom:7px;
+}
+.vsp2-step h3{margin:0 0 5px;font-size:16px;color:var(--gold);font-weight:800;}
+.vsp2-step p{margin:0;font-size:14.2px;color:#dcd3ec;line-height:1.55;}
+
+/* 5. APP-STORE STYLE TOOL HUB WITH CATEGORY FILTER */
+.vsp2-filters{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:13px;}
+.vsp2-fbtn{
+  cursor:pointer;padding:6px 13px;border-radius:999px;font-family:inherit;
+  border:1px solid rgba(255,215,0,0.35);background:rgba(255,255,255,0.05);
+  color:#e5ddf2;font-size:13px;font-weight:800;
+}
+.vsp2-fbtn.active{background:var(--gold);color:#18040e;border-color:#fff;}
+.vsp2-hub{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:12px;
+}
+.vsp2-tcard{
+  display:flex;flex-direction:column;justify-content:space-between;gap:10px;
+  padding:15px;border-radius:15px;background:rgba(255,255,255,0.045);
+  border:1.5px solid rgba(255,255,255,0.12);transition:transform .2s,border-color .2s;
+}
+.vsp2-tcard:hover{transform:translateY(-2px);border-color:var(--cyan);}
+.vsp2-tcard.featured{
+  grid-column:1 / -1;
+  background:linear-gradient(135deg,rgba(255,46,136,0.16),rgba(255,215,0,0.10) 55%,rgba(0,229,255,0.12));
+  border:2px solid var(--gold);
+  box-shadow:0 8px 26px rgba(255,215,0,0.16);
+}
+.vsp2-tcard.hidden{display:none;}
+.vsp2-tbadge{
+  display:inline-block;font-size:11.5px;font-weight:800;padding:3px 10px;
+  border-radius:999px;background:rgba(0,229,255,0.14);color:#8df2ff;margin-bottom:6px;
+}
+.vsp2-tcard.featured .vsp2-tbadge{
+  background:linear-gradient(90deg,var(--gold),var(--amber));color:#1a040e;
+}
+.vsp2-tcard h3{margin:0 0 5px;font-size:17.5px;color:#ffffff;font-weight:900;}
+.vsp2-tcard p{margin:0;font-size:14.4px;color:#dcd3ec;line-height:1.55;}
+.vsp2-tgo{
+  display:block;text-align:center;text-decoration:none !important;
+  padding:10px 14px;border-radius:11px;font-weight:900;font-size:14.8px;
+  background:rgba(0,229,255,0.16);border:1.5px solid var(--cyan);color:#ffffff !important;
+}
+.vsp2-tcard.featured .vsp2-tgo{
+  background:linear-gradient(90deg,#ff2e88,#ff9f1c,#ffd700);
+  border-color:#fff;color:#1a040e !important;font-size:16px;padding:12px 16px;
+}
+
+/* 6. ONE-TAP VIRAL SHAYARI COPY BANK */
+.vsp2-sh-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;
+}
+.vsp2-sh-card{
+  background:rgba(255,46,136,0.08);border:1px solid rgba(255,133,179,0.34);
+  border-radius:13px;padding:13px;display:flex;flex-direction:column;
+  justify-content:space-between;gap:9px;
+}
+.vsp2-sh-card p{margin:0;font-size:14.8px;color:#fff5fb;line-height:1.6;}
+.vsp2-copy-btn{
+  align-self:flex-start;cursor:pointer;border:1px solid var(--gold);
+  background:rgba(255,215,0,0.14);color:#ffe87c;font-family:inherit;
+  font-size:12.5px;font-weight:800;padding:5px 13px;border-radius:999px;
+}
+.vsp2-copy-btn.done{background:var(--mint);border-color:#fff;color:#052010;}
+
+/* 7. FAQ & VIRAL SHARE FOOTER */
+.vsp2-faq details{
+  background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);
+  border-radius:12px;padding:11px 14px;margin-bottom:8px;
+}
+.vsp2-faq summary{cursor:pointer;font-weight:800;color:#ffe680;font-size:15.5px;}
+.vsp2-faq details p{margin:7px 0 0;font-size:14.6px;color:#ded6ee;}
+
+.vsp2-share{
+  border-radius:18px;padding:22px 16px;text-align:center;
+  background:linear-gradient(135deg,#2a0845 0%,#7B0773 50%,#007488 100%);
+  border:1.5px solid rgba(255,215,0,0.5);
+}
+.vsp2-share h2{margin:0 0 6px;color:#ffffff;font-size:20px;font-weight:900;}
+.vsp2-share p{margin:0 auto 14px;max-width:600px;color:#f4ecff;font-size:14.8px;}
+.vsp2-share-btns{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;}
+.vsp2-sbtn{
+  cursor:pointer;border:none;border-radius:999px;padding:11px 20px;
+  font-family:inherit;font-size:14.8px;font-weight:900;text-decoration:none !important;
+}
+.vsp2-sbtn.wa{background:#25D366;color:#052110 !important;}
+.vsp2-sbtn.cp{background:#ffffff;color:#1a0526 !important;}
+
+.vsp2-footer{
+  text-align:center;margin-top:20px;padding:10px 8px;
+  font-size:13px;color:#b8accf;
+}
+.vsp2-footer strong{color:#ffd700;}
+</style>
+</head>
+<body>
+
+<main class="vsp2-page-shell">
+  <div class="vsp2-root" id="vsp2Root">
+
+    <!-- 1. ANIMATED ROYAL CINEMA HERO -->
+    <section class="vsp2-hero">
+      <canvas id="vsp2HeroCanvas"></canvas>
+      <div class="vsp2-hero-in">
+        <div class="vsp2-live-pill"><span class="vsp2-pulse"></span> 2027 SPECIAL • 100% FREE • NO WATERMARK</div>
+        <div>
+          <div class="vsp2-year-stage">
+            <span class="vsp2-y-old">2026</span>
+            <span class="vsp2-y-arr">➔</span>
+            <span class="vsp2-y-new">2027 ✨</span>
+          </div>
+        </div>
+        <h1>सिर्फ़ <span>1 फ़ोटो</span> से बनाएँ कैमरे से असंभव <span>4K मैजिक VFX रील</span> 🌌🎬</h1>
+        <p>बिना किसी एडिटिंग ऐप के—अपनी फ़ोटो, मनपसंद शायरी और MP3 या किसी भी वीडियो का ऑडियो निकालकर <strong>1080p, 2K और 4K MP4</strong> में वायरल स्टेटस व इंस्टाग्राम रील बनाएँ।</p>
+
+        <div class="vsp2-cta-row">
+          <a class="vsp2-btn-gold" href="https://vijayverma1525-bit.github.io/Xyz/" target="_blank" rel="noopener">🚀 अभी 4K मैजिक रील बनाएँ</a>
+          <a class="vsp2-btn-ghost" href="#vsp2ToolsHub">📂 सभी 7 लाइव टूल्स देखें ↓</a>
+        </div>
+
+        <div class="vsp2-stats">
+          <div class="vsp2-stat"><b>4K UHD</b><span>MP4 एक्सपोर्ट</span></div>
+          <div class="vsp2-stat"><b>4 VFX मोड</b><span>3D सिनेमा स्पार्क</span></div>
+          <div class="vsp2-stat"><b>0% लोगो</b><span>बिना वॉटरमार्क</span></div>
+          <div class="vsp2-stat"><b>100% सेफ़</b><span>लोकल प्राइवेसी</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE VFX MODE EXPLORER -->
+    <section class="vsp2-sec">
+      <div class="vsp2-sec-hd">
+        <h2>✨ 4 जादुई VFX मोड (टैप करके अंदर का जादू जानें)</h2>
+        <small>सिनेमा-ग्रेड एनिमेशन</small>
+      </div>
+
+      <div class="vsp2-vfx-tabs" id="vsp2VfxTabs">
+        <button type="button" class="vsp2-vtab active" data-k="vortex">🌌 टाइम-वोर्टेक्स 3D</button>
+        <button type="button" class="vsp2-vtab" data-k="portal">🌀 स्पार्क पोर्टल 3D</button>
+        <button type="button" class="vsp2-vtab" data-k="butterfly">🦋 जादुई तितलियाँ</button>
+        <button type="button" class="vsp2-vtab" data-k="royal">🎆 रॉयल आतिशबाज़ी</button>
+      </div>
+
+      <div class="vsp2-vfx-stage" id="vsp2VfxStage">
+        <div class="vsp2-vfx-orb" id="vsp2Orb">
+          <span class="ico" id="vsp2OrbIco">🌌</span>
+          <span class="tag" id="vsp2OrbTag">MOST VIRAL</span>
+        </div>
+        <div class="vsp2-vfx-info">
+          <h3 id="vsp2VfxTitle">टाइम-वोर्टेक्स 3D (रिवर्स ग्रैविटी + बुलेट-टाइम)</h3>
+          <p id="vsp2VfxDesc">2026 से 2027 बदलने से ठीक पहले 58 सुनहरे-नीले स्पार्क उल्टी दिशा में खिंचकर केंद्र में समाते हैं। फिर क्रोमैटिक सुपरनोवा ब्लास्ट के बाद 68 क्रिस्टल हवा में बुलेट-टाइम स्लो-मोशन में रुककर 3D में घूमते हैं—ऐसा इफ़ेक्ट जो सामान्य वीडियो रिकॉर्डिंग से संभव ही नहीं है!</p>
+          <div class="vsp2-chips" id="vsp2VfxChips">
+            <span class="vsp2-chip">⚡ रिवर्स ग्रैविटी</span>
+            <span class="vsp2-chip">💎 3D बुलेट-टाइम</span>
+            <span class="vsp2-chip">🌟 सेक्रेड मंडला</span>
+          </div>
+          <a class="vsp2-btn-gold" style="padding:10px 20px;font-size:14.5px;" href="https://vijayverma1525-bit.github.io/Xyz/" target="_blank" rel="noopener">🎬 इस VFX के साथ वीडियो बनाएँ →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 5-STEP VISUAL GUIDE -->
+    <section class="vsp2-sec">
+      <div class="vsp2-sec-hd">
+        <h2>📲 60 सेकंड में जादुई वीडियो कैसे बनाएँ?</h2>
+        <small>सिर्फ़ 5 आसान स्टेप</small>
+      </div>
+      <div class="vsp2-steps">
+        <div class="vsp2-step">
+          <span class="vsp2-step-n">STEP 1</span>
+          <h3>📷 अपनी फ़ोटो लगाएँ</h3>
+          <p>नीचे दिए गए टूल लिंक को <strong>Google Chrome</strong> में खोलें, गैलरी से अपनी फ़ोटो चुनें और उंगली से ज़ूम व पोज़िशन सेट करें।</p>
+        </div>
+        <div class="vsp2-step">
+          <span class="vsp2-step-n">STEP 2</span>
+          <h3>🎵 गाना या वीडियो चुनें</h3>
+          <p>MP3 गाना या किसी भी रील/MP4 वीडियो को चुनें—टूल अपने-आप ऑडियो निकाल लेगा और Start/End स्लाइडर से ट्रिम करने देगा।</p>
+        </div>
+        <div class="vsp2-step">
+          <span class="vsp2-step-n">STEP 3</span>
+          <h3>✍️ शायरी सेट करें</h3>
+          <p>नीचे दिए गए शायरी बैंक से शायरी कॉपी करें या खुद लिखें, और स्क्रीन पर उंगली से खिसकाकर सही जगह बैठाएँ।</p>
+        </div>
+        <div class="vsp2-step">
+          <span class="vsp2-step-n">STEP 4</span>
+          <h3>🌌 VFX और क्वालिटी चुनें</h3>
+          <p>4 मैजिक VFX मोड में से मनपसंद चुनें और <strong>1080p FHD, 2K या 4K</strong> क्वालिटी के साथ "स्मार्ट FFmpeg MP4" चुनें।</p>
+        </div>
+        <div class="vsp2-step">
+          <span class="vsp2-step-n">STEP 5</span>
+          <h3>⬇️ डाउनलोड और शेयर</h3>
+          <p><strong>"MP4 बनाएँ"</strong> दबाएँ—कुछ सेकंड में बिना वॉटरमार्क वीडियो तैयार हो जाएगा। WhatsApp, Instagram और YouTube Shorts पर शेयर करें!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ALL 7 LIVE STUDIO LINKS HUB (FILTERABLE APP STORE STYLE) -->
+    <section class="vsp2-sec" id="vsp2ToolsHub">
+      <div class="vsp2-sec-hd">
+        <h2>🚀 सभी लाइव स्टूडियो और स्पेशल वर्ज़न हब</h2>
+        <small>7 वर्किंग लिंक्स</small>
+      </div>
+
+      <div class="vsp2-filters" id="vsp2Filters">
+        <button type="button" class="vsp2-fbtn active" data-cat="all">✨ सभी टूल्स (7)</button>
+        <button type="button" class="vsp2-fbtn" data-cat="vfx">🌌 4K मैजिक व FFmpeg</button>
+        <button type="button" class="vsp2-fbtn" data-cat="fast">⚡ फ़ास्ट व बैकअप</button>
+        <button type="button" class="vsp2-fbtn" data-cat="special">🎓 बैच स्पेशल</button>
+      </div>
+
+      <div class="vsp2-hub" id="vsp2HubGrid">
+        <div class="vsp2-tcard featured" data-cat="vfx">
+          <div>
+            <span class="vsp2-tbadge">🏆 नंबर 1 • सबसे लेटेस्ट व धमाकेदार वर्ज़न (Recommended)</span>
+            <h3>1. Cinema Magic VFX 4K Shayari Studio (Latest)</h3>
+            <p>टाइम-वोर्टेक्स 3D, स्पार्क पोर्टल 3D, जादुई तितलियाँ, वीडियो से ऑटो ऑडियो एक्सट्रैक्शन, मूवेबल शायरी और एंटी-क्रैश हार्डवेयर + FFmpeg 4K MP4 एक्सपोर्ट के साथ हमारा सबसे ताक़तवर टूल।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/Xyz/" target="_blank" rel="noopener">🌌 मुख्य 4K Magic VFX Studio खोलें →</a>
+        </div>
+
+        <div class="vsp2-tcard" data-cat="vfx">
+          <div>
+            <span class="vsp2-tbadge">🎬 FFmpeg 4K सिनेमैटिक</span>
+            <h3>2. FFmpeg 4K Cinematic Video Studio</h3>
+            <p>रियलिस्टिक सिल्क आतिशबाज़ी, 1080p/2K/4K FFmpeg MP4 और शानदार शायरी लेआउट वाला सिनेमैटिक स्टूडियो।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/Cinematic-video-/" target="_blank" rel="noopener">🎬 Cinematic Studio खोलें →</a>
+        </div>
+
+        <div class="vsp2-tcard" data-cat="vfx">
+          <div>
+            <span class="vsp2-tbadge">🎆 2027 स्पेशल FFmpeg</span>
+            <h3>3. 2026 → 2027 FFmpeg Reel Studio</h3>
+            <p>नए साल 2027 काउंटडाउन ट्रांज़िशन, कस्टम ऑडियो ट्रिमिंग और फुल HD/4K डाउनलोड के लिए डेडिकेटेड सर्वर।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/Happy-New-year-2027/" target="_blank" rel="noopener">✨ 2027 FFmpeg टूल खोलें →</a>
+        </div>
+
+        <div class="vsp2-tcard" data-cat="fast">
+          <div>
+            <span class="vsp2-tbadge">🎞️ 4K बैकअप सर्वर</span>
+            <h3>4. 4K Viral Reel &amp; Video Mirror</h3>
+            <p>अगर मुख्य लिंक पर ट्रैफ़िक ज़्यादा हो, तो इस तेज़ FFmpeg मिरर से तुरंत अपनी 4K शायरी रील बनाएँ।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/Video/" target="_blank" rel="noopener">🎞️ Video Mirror खोलें →</a>
+        </div>
+
+        <div class="vsp2-tcard" data-cat="fast">
+          <div>
+            <span class="vsp2-tbadge">💎 क्लासिक 4K स्टूडियो</span>
+            <h3>5. 2026 → 2027 4K Viral Shayari Studio</h3>
+            <p>तेज़ लाइव प्रीव्यू, 4K फ़ोटो पोस्टर सेव और डायरेक्ट MP3/वीडियो ऑडियो सपोर्ट वाला क्लासिक वर्ज़न।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/ggg/" target="_blank" rel="noopener">💎 क्लासिक 4K खोलें →</a>
+        </div>
+
+        <div class="vsp2-tcard" data-cat="fast">
+          <div>
+            <span class="vsp2-tbadge">⚡ लो-RAM फ़ोन स्पेशल</span>
+            <h3>6. सिंगल फ़ोटो म्यूज़िक रील मेकर (v2)</h3>
+            <p>कम RAM वाले या पुराने मोबाइल के लिए सबसे हल्का और तेज़ वर्ज़न—बिना रुके तुरंत रील और स्टेटस बनाएँ।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/Happy-New-year-/" target="_blank" rel="noopener">⚡ Fast Studio v2 खोलें →</a>
+        </div>
+
+        <div class="vsp2-tcard" data-cat="special">
+          <div>
+            <span class="vsp2-tbadge">🎓 D.El.Ed. बैच 2024–26</span>
+            <h3>7. 18 फ़रवरी • यादों का सफ़र (स्पेशल पेज)</h3>
+            <p>D.El.Ed. बैच 2024–26 के साथियों की ख़ूबसूरत यादों और नववर्ष 2027 की शुभकामनाओं को समर्पित ख़ास इंटरैक्टिव पेज।</p>
+          </div>
+          <a class="vsp2-tgo" href="https://vijayverma1525-bit.github.io/Vijay-/" target="_blank" rel="noopener">🎓 यादों का सफ़र देखें →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ONE-TAP COPY TRENDING 2027 SHAYARI BANK (FOR REELS!) -->
+    <section class="vsp2-sec">
+      <div class="vsp2-sec-hd">
+        <h2>✍️ वीडियो में लगाने के लिए बेस्ट 2027 शायरी (1-टैप कॉपी)</h2>
+        <small>कॉपी करें → स्टूडियो में पेस्ट करें</small>
+      </div>
+      <div class="vsp2-sh-grid">
+        <div class="vsp2-sh-card">
+          <p>बीता साल बहुत कुछ सिखा गया,<br>अब 2027 में शांत रहकर बड़ा कमाल करना है। 🔥✨</p>
+          <button type="button" class="vsp2-copy-btn" data-txt="बीता साल बहुत कुछ सिखा गया,&#10;अब 2027 में शांत रहकर बड़ा कमाल करना है। 🔥✨">📋 शायरी कॉपी करें</button>
+        </div>
+        <div class="vsp2-sh-card">
+          <p>साल बदलते हैं, वक़्त गुज़र जाता है,<br>पर सच्चे दोस्तों का साथ हमेशा दिल में रह जाता है। ❤️</p>
+          <button type="button" class="vsp2-copy-btn" data-txt="साल बदलते हैं, वक़्त गुज़र जाता है,&#10;पर सच्चे दोस्तों का साथ हमेशा दिल में रह जाता है। ❤️">📋 शायरी कॉपी करें</button>
+        </div>
+        <div class="vsp2-sh-card">
+          <p>नया सवेरा नई किरण के साथ आया है,<br>नया साल 2027 खुशियों की सौगात लाया है। 🎆✨</p>
+          <button type="button" class="vsp2-copy-btn" data-txt="नया सवेरा नई किरण के साथ आया है,&#10;नया साल 2027 खुशियों की सौगात लाया है। 🎆✨">📋 शायरी कॉपी करें</button>
+        </div>
+        <div class="vsp2-sh-card">
+          <p>ज़्यादा कुछ नहीं चाहिए नए साल से,<br>बस अपनों की मुस्कान और दिल में सुकून रहे। 🌙✨</p>
+          <button type="button" class="vsp2-copy-btn" data-txt="ज़्यादा कुछ नहीं चाहिए नए साल से,&#10;बस अपनों की मुस्कान और दिल में सुकून रहे। 🌙✨">📋 शायरी कॉपी करें</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SEO FAQ ACCORDION -->
+    <section class="vsp2-sec vsp2-faq">
+      <div class="vsp2-sec-hd">
+        <h2>❓ ज़रूरी सवाल-जवाब (FAQ)</h2>
+        <small>मदद और टिप्स</small>
+      </div>
+      <details open>
+        <summary>1. बेस्ट 1080p / 2K / 4K वीडियो के लिए कौन-सा ब्राउज़र इस्तेमाल करें?</summary>
+        <p>हमेशा <strong>Google Chrome</strong> में लिंक खोलें और डाउनलोड के समय <strong>"⚡ स्मार्ट FFmpeg MP4"</strong> चुनें। यदि फ़ोन की RAM कम हो तो <strong>"🎞️ FFmpeg सेफ़ बैच"</strong> या <strong>Fast Studio v2</strong> इस्तेमाल करें।</p>
+      </details>
+      <details>
+        <summary>2. क्या मैं किसी Instagram Reel या वीडियो का गाना इसमें लगा सकता हूँ?</summary>
+        <p>जी हाँ! टूल के सेक्शन 2 में सीधे गैलरी से कोई भी MP4 वीडियो चुन लें—टूल अपने-आप उसका ऑडियो निकाल लेगा और वीडियो की लंबाई भी ठीक उतनी ही सेट कर देगा।</p>
+      </details>
+      <details>
+        <summary>3. क्या इसमें कोई वॉटरमार्क आता है या लॉगिन करना पड़ता है?</summary>
+        <p>बिलकुल नहीं। यह 100% फ्री, बिना लॉगिन और बिना वॉटरमार्क है। आपकी फ़ोटो भी आपके ही फ़ोन में रहती है, कहीं अपलोड नहीं होती।</p>
+      </details>
+    </section>
+
+    <!-- 7. VIRAL SHARE BOX -->
+    <section class="vsp2-share">
+      <h2>🎁 दोस्तों को भी यह जादुई 4K टूल भेजें!</h2>
+      <p>अपने WhatsApp स्टेटस और कॉलेज/दोस्त ग्रुप में यह पेज शेयर करें ताकि हर कोई अपनी 1 फ़ोटो से फ्री में 2027 जादुई रील बना सके।</p>
+      <div class="vsp2-share-btns">
+        <button type="button" class="vsp2-sbtn wa" id="vsp2WaBtn">📲 WhatsApp पर शेयर करें</button>
+        <button type="button" class="vsp2-sbtn cp" id="vsp2LinkBtn">🔗 पेज का लिंक कॉपी करें</button>
+      </div>
+    </section>
+
+    <footer class="vsp2-footer">
+      स्नेह एवं रचनात्मकता के साथ • <strong>Vijay Verma</strong> • <strong>Vijay Study Planet</strong>
+    </footer>
+
+  </div>
+</main>
+
+<script>
+(function(){
+  'use strict';
+  // 1. Lightweight Animated Starfield & Sparks in Hero Banner
+  var c = document.getElementById('vsp2HeroCanvas');
+  if (c && c.getContext) {
+    var ctx = c.getContext('2d'), w = 0, h = 0;
+    var pts = Array.from({length: 34}, function(_, i){
+      return {
+        x: Math.random(), y: Math.random(),
+        r: 1.1 + Math.random() * 2.2,
+        vy: 0.0007 + Math.random() * 0.0014,
+        ph: i * 0.9,
+        col: i % 3 === 0 ? '#ffd700' : (i % 3 === 1 ? '#00e5ff' : '#ff6ec7')
+      };
+    });
+    function resize(){
+      var rect = c.parentNode.getBoundingClientRect();
+      w = c.width = Math.max(300, Math.floor(rect.width));
+      h = c.height = Math.max(240, Math.floor(rect.height));
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    var t = 0;
+    function drawHero(){
+      requestAnimationFrame(drawHero);
+      if (document.hidden) return;
+      t += 0.03;
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < pts.length; i++){
+        var p = pts[i];
+        p.y -= p.vy;
+        if (p.y < -0.05) { p.y = 1.05; p.x = Math.random(); }
+        var al = 0.25 + 0.65 * Math.abs(Math.sin(t + p.ph));
+        ctx.globalAlpha = al;
+        ctx.fillStyle = p.col;
+        ctx.beginPath();
+        ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+    requestAnimationFrame(drawHero);
+  }
+
+  // 2. Interactive VFX Explorer Tabs
+  var vfxData = {
+    vortex: {
+      ico: '🌌', tag: 'MOST VIRAL',
+      title: 'टाइम-वोर्टेक्स 3D (रिवर्स ग्रैविटी + बुलेट-टाइम)',
+      desc: '2026 से 2027 बदलने से ठीक पहले 58 सुनहरे-नीले स्पार्क उल्टी दिशा में खिंचकर केंद्र में समाते हैं। फिर क्रोमैटिक सुपरनोवा ब्लास्ट के बाद 68 क्रिस्टल हवा में बुलेट-टाइम स्लो-मोशन में रुककर 3D में घूमते हैं—ऐसा इफ़ेक्ट जो सामान्य वीडियो रिकॉर्डिंग से संभव ही नहीं है!',
+      chips: ['⚡ रिवर्स ग्रैविटी', '💎 3D बुलेट-टाइम', '🌟 सेक्रेड मंडला']
+    },
+    portal: {
+      ico: '🌀', tag: 'SCI-FI PORTAL',
+      title: 'स्पार्क पोर्टल 3D (घूमता गोल्डन रिंग + हाइपरस्पेस)',
+      desc: '2027 के चारों ओर डॉक्टर स्ट्रेंज स्टाइल में तेज़ी से घूमता हुआ 3D गोल्डन पोर्टल खुलता है। इसकी किनारी से 92 दहकती चिंगारियाँ छिटककर गिरती हैं और पीछे हाइपरस्पेस स्टारलाइट बाहर की ओर दौड़ती है।',
+      chips: ['🔥 92 टैंजेंट स्पार्क्स', '🚀 हाइपरस्पेस वार्प', '✨ एनामॉर्फ़िक फ़्लेयर']
+    },
+    butterfly: {
+      ico: '🦋', tag: 'DREAMY MAGIC',
+      title: 'जादुई तितलियाँ + 3D औरोरा सिल्क रिबन',
+      desc: '16 चमकती हुई होलोग्राफ़िक लाइट तितलियाँ पंख फड़फड़ाते हुए और पीछे सुनहरी फ़ेयरी डस्ट छोड़ते हुए आपकी फ़ोटो के ऊपर उड़ती हैं। साथ में दो 3D औरोरा सिल्क रिबन शायरी को जादुई लुक देते हैं।',
+      chips: ['🦋 16 लाइट तितलियाँ', '✨ फ़ेयरी डस्ट ट्रेल', '🎀 3D औरोरा रिबन']
+    },
+    royal: {
+      ico: '🎆', tag: '4K REALISTIC',
+      title: 'रॉयल 3D सिल्क आतिशबाज़ी + लेंस फ़्लेयर',
+      desc: 'असली एयर-ड्रैग और ग्रैविटी फ़िज़िक्स पर बनी 3D विलो व पाम आतिशबाज़ी—जहाँ हर धमाके के साथ आसमान पर मुलायम रोशनी फैलती है और बड़े धमाकों पर हॉलीवुड स्टाइल लेंस फ़्लेयर चमकता है।',
+      chips: ['🎆 3D फ़िज़िक्स ट्रेल्स', '🌠 कर्व्ड रॉकेट', '📽️ लेंस फ़्लेयर']
+    }
+  };
+  var vTabs = document.querySelectorAll('#vsp2VfxTabs .vsp2-vtab');
+  vTabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      vTabs.forEach(function(x){ x.classList.remove('active'); });
+      btn.classList.add('active');
+      var d = vfxData[btn.getAttribute('data-k')] || vfxData.vortex;
+      document.getElementById('vsp2OrbIco').textContent = d.ico;
+      document.getElementById('vsp2OrbTag').textContent = d.tag;
+      document.getElementById('vsp2VfxTitle').textContent = d.title;
+      document.getElementById('vsp2VfxDesc').textContent = d.desc;
+      document.getElementById('vsp2VfxChips').innerHTML = d.chips.map(function(c){
+        return '<span class="vsp2-chip">' + c + '</span>';
+      }).join('');
+    });
+  });
+
+  // 3. Tool Hub Category Filter
+  var fBtns = document.querySelectorAll('#vsp2Filters .vsp2-fbtn');
+  var cards = document.querySelectorAll('#vsp2HubGrid .vsp2-tcard');
+  fBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      fBtns.forEach(function(x){ x.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-cat');
+      cards.forEach(function(card){
+        var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  // 4. One-Tap Shayari Copy Buttons
+  function copyText(str, btn, doneLbl, origLbl){
+    function mark(){
+      btn.textContent = doneLbl;
+      btn.classList.add('done');
+      setTimeout(function(){ btn.textContent = origLbl; btn.classList.remove('done'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(str).then(mark).catch(function(){ fallbackCopy(str, mark); });
+    } else {
+      fallbackCopy(str, mark);
+    }
+  }
+  function fallbackCopy(str, cb){
+    var ta = document.createElement('textarea');
+    ta.value = str; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    ta.remove(); cb();
+  }
+  document.querySelectorAll('.vsp2-copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-txt') || '', btn, '✅ कॉपी हो गया!', '📋 शायरी कॉपी करें');
+    });
+  });
+
+  // 5. WhatsApp & Page Link Share Buttons
+  var waBtn = document.getElementById('vsp2WaBtn');
+  if (waBtn) {
+    waBtn.addEventListener('click', function(){
+      var msg = '🌌 सिर्फ़ 1 फ़ोटो और शायरी से कैमरे से असंभव 4K मैजिक 3D VFX रील फ्री में बनाएँ (बिना ऐप, बिना वॉटरमार्क) 👇\n' + window.location.href;
+      window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+  }
+  var linkBtn = document.getElementById('vsp2LinkBtn');
+  if (linkBtn) {
+    linkBtn.addEventListener('click', function(){
+      copyText(window.location.href, linkBtn, '✅ लिंक कॉपी हो गया!', '🔗 पेज का लिंक कॉपी करें');
+    });
+  }
+})();
+</script>
+</body>
+</html>
